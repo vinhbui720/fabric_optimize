@@ -1,0 +1,6 @@
+[submodule "fabrics"]
+	path = fabrics
+	url = https://github.com/tud-amr/fabrics.git
+[submodule "multi-robot-fabrics"]
+	path = multi-robot-fabrics
+	url = https://github.com/tud-amr/multi-robot-fabrics.git

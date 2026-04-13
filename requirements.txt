@@ -1,0 +1,41 @@
+# ============================================================
+# Fabrics – Core Python dependencies
+# Python >= 3.10 required
+# ============================================================
+
+# --- Fabrics package (install from local source) ------------
+# Install with: pip install -e .
+# (listed here for reference; handled by pip install -e .)
+
+# --- Core fabrics dependencies (from pyproject.toml) --------
+casadi>=3.5.5
+numpy>=1.15.3,<2.0
+geomdl>=5.3.1
+pyquaternion>=0.9.9
+pickle-mixin>=1.0.2
+quaternionic>=1.0.0
+mpscenes>=0.4
+pynput>=1.7.6
+vector>=1.1.1
+deprecation>=2.1.0
+forwardkinematics>=1.2.2
+
+# --- Tutorials / Jupyter extras -----------------------------
+matplotlib>=3.7.0
+jupyterlab>=3.6.1
+planarenvs>=1.5.1
+
+# --- Jupyter kernel -----------------------------------------
+ipykernel>=6.0.0
+ipython>=8.0.0
+jupyter_client>=7.0.0
+jupyter_core>=5.0.0
+
+# --- Testing ------------------------------------------------
+pytest>=6.2.5
+pytest-cov>=4.0.0
+
+# --- Optional: simulation backends (uncomment as needed) ----
+# pybullet>=3.2.1
+# dm-control>=1.0.26
+# imageio>=2.36.1
