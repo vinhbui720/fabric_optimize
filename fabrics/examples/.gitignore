@@ -1,0 +1,5 @@
+*.pkl
+*.pbz2
+*.c
+panda_local
+MUJOCO_LOG.TXT
